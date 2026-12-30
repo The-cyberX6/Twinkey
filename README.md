@@ -19,7 +19,7 @@ Give TwinKey two HAR files — one captured while browsing as "user A", one as "
 ## Install
 
 ```bash
-git clone https://github.com/Cyber-diety/twinkey.git
+https://github.com/The-cyberX6/Twinkey.git
 cd twinkey
 pip install httpx --break-system-packages   # or use a venv
 ```
